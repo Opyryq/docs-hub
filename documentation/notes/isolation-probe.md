@@ -1,3 +1,0 @@
-# Isolation Probe
-
-Temporary probe.
